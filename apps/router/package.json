@@ -6,8 +6,8 @@
     "build": "tsc"
   },
   "dependencies": {
-    "@hono/node-server": "^1.13.8",
-    "hono": "^4.7.2",
+    "@hono/node-server": "^1.19.13",
+    "hono": "^4.12.14",
     "ioredis": "^5.5.0",
     "mime-types": "^2.1.35"
   },
